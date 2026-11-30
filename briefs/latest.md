@@ -1,4 +1,4 @@
-# Frontier AI Brief - 2026-11-23
+# Frontier AI Brief - 2026-11-30
 
 No material frontier developments since the previous review.
 
